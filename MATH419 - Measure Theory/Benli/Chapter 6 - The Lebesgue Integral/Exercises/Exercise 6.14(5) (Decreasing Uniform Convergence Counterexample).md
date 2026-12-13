@@ -4,7 +4,9 @@
 > If $f_n=\frac{1}{n}\cdot\chi_{[n,\infty)}$, show that the sequence $(f_n)$ is decreasing and converges uniformly to $f=0$. Also show that $\lim_{n\to\infty}\int f_n\,dm\ne\int f\,dm$. (So there is no decreasing version of the [monotone convergence theorem](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md), even for uniformly convergent sequences.)
 
 ###### Proof.
-> [!pf] *Proof.* Since $[n+1,\infty)\subseteq[n,\infty)$, for every $x\in\mathbb{R}$,
+> [!pf] *Proof.* **Key idea.** The height $1/n$ controls the uniform error, while the set on which $f_n$ has that height has infinite measure.
+>
+> Since $[n+1,\infty)\subseteq[n,\infty)$, for every $x\in\mathbb{R}$,
 >
 > $$
 > f_{n+1}(x)
@@ -14,7 +16,7 @@
 > =f_n(x).
 > $$
 >
-> Thus $(f_n)$ is decreasing. Given $\varepsilon>0$, choose an integer $N>1/\varepsilon$. For every $n\ge N$ and every $x\in\mathbb{R}$,
+> Thus $(f_n)$ is decreasing. Since $f_n(n)=1/n$ and $0\le f_n(x)\le 1/n$ for all $x$, we have $\sup_{x\in\mathbb{R}}|f_n(x)|=1/n$. Given $\varepsilon>0$, choose an integer $N>1/\varepsilon$. For every $n\ge N$ and every $x\in\mathbb{R}$,
 >
 > $$
 > |f_n(x)|\le\frac{1}{n}\le\frac{1}{N}<\varepsilon.
@@ -22,7 +24,7 @@
 >
 > Therefore $f_n$ converges uniformly to zero.
 >
-> For each fixed $n$, the set $[n,\infty)$ contains intervals of arbitrarily large length, so $m([n,\infty))=+\infty$. As $1/n>0$, [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) gives
+> For each fixed $n$, $f_n$ takes only the two values $0$ and $1/n$, so it is simple. The set $[n,\infty)$ contains intervals of arbitrarily large length, so $m([n,\infty))=+\infty$. By [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and the convention $0\cdot\infty=0$,
 >
 > $$
 > \int_{\mathbb{R}} f_n\,dm

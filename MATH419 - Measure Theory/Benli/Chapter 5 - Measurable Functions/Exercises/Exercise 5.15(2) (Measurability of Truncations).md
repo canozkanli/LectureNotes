@@ -8,10 +8,16 @@
 > Show that $f_r$ is measurable.
 
 ###### Proof.
-> [!pf] *Proof.* Fix $r>0$. Since $-r\le f^r(x)\le r$ for every $x\in X$, the set $\{x\in X:f^r(x)>a\}$ is all of $X$ when $a<-r$ and is empty when $a\ge r$. If $-r\le a<r$, upper truncation replaces values above $r$ with $r>a$, and lower truncation replaces values below $-r$ with $-r\le a$. Hence $f^r(x)>a$ if and only if $f(x)>a$ in this case. Thus
+> [!pf] *Proof.* Fix $r>0$ and $a\in\mathbb{R}$. Since $-r\le f_r(x)\le r$ for every $x\in X$, the set $\{x\in X:f_r(x)>a\}$ equals $X$ when $a<-r$ and is empty when $a\ge r$. If $-r\le a<r$, the formula $f_r(x)=\min\{r,\max\{-r,f(x)\}\}$ gives
 >
 > $$
-> \{x\in X:f^r(x)>a\}
+> f_r(x)>a\iff \max\{-r,f(x)\}>a\iff f(x)>a.
+> $$
+>
+> The first equivalence uses $r>a$, and the second uses $-r\le a$. Therefore
+>
+> $$
+> \{x\in X:f_r(x)>a\}
 > =
 > \begin{cases}
 > X,&a<-r,\\
@@ -20,10 +26,11 @@
 > \end{cases}
 > $$
 >
-> Since $X,\varnothing\in\mathcal A$ and $f$ is measurable, all three sets on the right belong to $\mathcal A$. Therefore $f^r$ is measurable by [Definition 32 (Measurable Extended Real-Valued Function)](../Definition%2032%20%28Measurable%20Extended%20Real-Valued%20Function%29.md).$\blacksquare$
+> Since $X,\varnothing\in\mathcal{A}$ and $f$ is measurable, $\{x\in X:f_r(x)>a\}\in\mathcal{A}$ for every $a\in\mathbb{R}$. Hence $f_r$ is measurable by [Definition 29 (Measurable Real-Valued Function)](../Definition%2029%20%28Measurable%20Real-Valued%20Function%29.md).$\blacksquare$
 
 ###### Dependencies.
 - [[Lemma 10 (Products of Extended Measurable Functions)]]
+- [Definition 29 (Measurable Real-Valued Function)](../Definition%2029%20%28Measurable%20Real-Valued%20Function%29.md)
 - [[Definition 32 (Measurable Extended Real-Valued Function)]]
 - [[Lemma 6 (Equivalent Measurability Tests)]]
 

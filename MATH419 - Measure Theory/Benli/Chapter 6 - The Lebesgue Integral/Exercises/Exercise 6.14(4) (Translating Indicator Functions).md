@@ -4,27 +4,17 @@
 > Let $f_n=\chi_{(n,n+1)}$. Show that $\lim_{n\to\infty}\int f_n\,dm\ne\int\lim_{n\to\infty}f_n\,dm$.
 
 ###### Proof.
-> [!pf] *Proof.* Fix $n$ and put $I_n=(n,n+1)$. The simple function $f_n$ has the standard representation $f_n=0\chi_{\mathbb{R}\setminus I_n}+1\chi_{I_n}$. By [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Theorem 12 (Measurability of Cells)](../../Chapter%203%20-%20Measure%20Theory/Theorem%2012%20%28Measurability%20of%20Cells%29.md), the left-hand side is
+> [!pf] *Proof.* **Key idea.** The interval $(n,n+1)$ eventually lies to the right of any fixed point and has length $1$ for every $n$.
+>
+> Fix $x\in\mathbb{R}$ and choose $N\in\mathbb{N}$ with $N>x$. For every $n\ge N$, we have $x<n$, so $f_n(x)=0$. Thus $f_n\to0$ pointwise and $\int_{\mathbb{R}}\lim_{n\to\infty} f_n\,dm=0$.
+>
+> By [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Theorem 12 (Measurability of Cells)](../../Chapter%203%20-%20Measure%20Theory/Theorem%2012%20%28Measurability%20of%20Cells%29.md), for every $n\ge1$,
 >
 > $$
-> \begin{aligned}
-> \lim_{n\to\infty}\int_{\mathbb{R}} f_n\,dm
-> &=\lim_{n\to\infty}\left[0\cdot m(\mathbb{R}\setminus I_n)+1\cdot m(I_n)\right]\\
-> &=\lim_{n\to\infty}\bigl[0+((n+1)-n)\bigr]
-> =1.
-> \end{aligned}
+> \int_{\mathbb{R}} f_n\,dm=m((n,n+1))=(n+1)-n=1.
 > $$
 >
-> The zero term uses the convention $0\cdot\infty=0$.
->
-> For the right-hand side, fix $x\in\mathbb{R}$ and choose an integer $N>x$. For every $n\ge N$, we have $x<n$, so $x\notin I_n$ and $f_n(x)=0$. Hence $\lim_{n\to\infty}f_n(x)=0$ for every $x$, and
->
-> $$
-> \int_{\mathbb{R}}\left(\lim_{n\to\infty}f_n(x)\right)\,dm(x)
-> =\int_{\mathbb{R}}0\,dm(x)=0.
-> $$
->
-> Thus the two sides are unequal. The increasing-sequence hypothesis of [Theorem 27 (Monotone Convergence Theorem)](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md) fails because $f_1(3/2)=1>0=f_2(3/2)$.$\blacksquare$
+> Hence $\lim_{n\to\infty}\int_{\mathbb{R}} f_n\,dm=1\ne0=\int_{\mathbb{R}}\lim_{n\to\infty}f_n\,dm$. The increasing-sequence hypothesis of [Theorem 27 (Monotone Convergence Theorem)](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md) fails because $f_1(3/2)=1>0=f_2(3/2)$.$\blacksquare$
 
 ###### Dependencies.
 - [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md)
