@@ -2,7 +2,7 @@
 > [!thm] [Theorem 32 (Lebesgue Criterion for Riemann Integrability)](Theorem%2032%20%28Lebesgue%20Criterion%20for%20Riemann%20Integrability%29.md): A bounded $f:[a,b]\to\mathbb{R}$ is Riemann integrable if and only if it is continuous almost everywhere: its set of discontinuities has Lebesgue measure zero.
 
 ###### Examples.
-> [!eg] Ex. 1: {unresolved: the source assigns the integral calculation but does not give its value.} (see [Exercise 7.12(12) (Riemann Integral of Cantor Complements)](Exercises/Exercise%207.12%2812%29%20%28Riemann%20Integral%20of%20Cantor%20Complements%29.md)).
+> [!eg] Ex. 1: The indicator of the complement of the Cantor set in $[0,1]$ is Riemann integrable, with integral $1$ (see [Exercise 7.12(12) (Riemann Integral of Cantor Complements)](Exercises/Exercise%207.12%2812%29%20%28Riemann%20Integral%20of%20Cantor%20Complements%29.md)).
 
 ###### Proof.
 > [!pf] *Proof.* Set $G_n(x)=\sup\{f(y):|y-x|\le1/n,\ y\in[a,b]\}$ and $H_n(x)=\inf\{f(y):|y-x|\le1/n,\ y\in[a,b]\}$. Then $G_n$ decreases to $G$ and $H_n$ increases to $H$, with $H_n\le H\le f\le G\le G_n$. The source proves that $G(x)=H(x)$ if and only if $f$ is continuous at $x$. If $f$ is continuous, choose $n$ so that all values within $1/n$ of $x$ lie within $\epsilon$ of $f(x)$. Then $G(x)\le f(x)+\epsilon$ and $H(x)\ge f(x)-\epsilon$, so their difference tends to zero. Conversely, the source asks for $n$ with $1/n<\epsilon$ and $G_n(x)-H_n(x)<1/n$ {unresolved: convergence of this difference to zero does not justify this particular rate}. It then places $f(y)$, for $|y-x|<1/n$, between $f(x)-1/n$ and $f(x)+1/n$, concluding continuity.

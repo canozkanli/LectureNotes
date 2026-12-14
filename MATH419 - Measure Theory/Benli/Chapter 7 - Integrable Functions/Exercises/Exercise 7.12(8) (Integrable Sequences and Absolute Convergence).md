@@ -5,8 +5,7 @@
 > \int f\,d\mu=\sum_{n=1}^{\infty}f(n).
 > $$
 
-###### Proof.
-> [!pf] *Proof.* Every function on $\mathbb{N}$ is measurable with respect to $\mathcal{P}(\mathbb{N})$. To see how the counting-measure formula in [Exercise 6.14(3) (Integration with Counting Measure)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Exercises/Exercise%206.14%283%29%20%28Integration%20with%20Counting%20Measure%29.md) applies here, let $h:\mathbb{N}\to[0,\infty)$ and put $h_N=\sum_{n=1}^{N}h(n)\chi_{\{n\}}$. For each fixed $k$, $h_N(k)$ is zero for $N<k$ and equals $h(k)$ for $N\ge k$. Hence $h_N\uparrow h$ pointwise. By [Definition 40 (Integral of A Simple Function)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Lemma 11 (Properties of Simple-Function Integrals)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Lemma%2011%20%28Properties%20of%20Simple-Function%20Integrals%29.md),
+> [!rem] The counting-measure formula for nonnegative functions also follows from monotone convergence. Let $h:\mathbb{N}\to[0,\infty)$ and put $h_N=\sum_{n=1}^{N}h(n)\chi_{\{n\}}$. For each fixed $k$, $h_N(k)$ is zero for $N<k$ and equals $h(k)$ for $N\ge k$. Hence $h_N\uparrow h$ pointwise. By [Definition 40 (Integral of A Simple Function)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Lemma 11 (Properties of Simple-Function Integrals)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Lemma%2011%20%28Properties%20of%20Simple-Function%20Integrals%29.md),
 >
 > $$
 > \int_{\mathbb{N}} h_N\,d\mu
@@ -16,13 +15,20 @@
 >
 > since $\mu(\{n\})=1$. By the [Monotone Convergence Theorem](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md), $\int_{\mathbb{N}} h\,d\mu=\lim_{N\to\infty}\sum_{n=1}^{N}h(n)=\sum_{n=1}^{\infty}h(n)$, with $+\infty$ allowed.
 >
-> Applying this formula to $h=|f|$ gives
+###### Proof.
+> [!pf] *Proof.* **Key idea.** Apply the counting-measure formula to $|f|$ to test integrability, then to $f^+$ and $f^-$ to compute the signed integral.
+>
+> Every function on $\mathbb{N}$ is measurable with respect to $\mathcal{P}(\mathbb{N})$. By [Exercise 7.12(1) (The Absolute-Integral Criterion)](Exercise%207.12%281%29%20%28The%20Absolute-Integral%20Criterion%29.md) and the counting-measure formula for nonnegative functions from [Exercise 6.14(3)(b)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Exercises/Exercise%206.14%283%29%20%28Integration%20with%20Counting%20Measure%29.md),
 >
 > $$
-> \int_{\mathbb{N}} |f|\,d\mu=\sum_{n=1}^{\infty}|f(n)|.
+> f\in L(\mathbb{N},\mathcal{P}(\mathbb{N}),\mu)
+> \quad\Longleftrightarrow\quad
+> \int_{\mathbb{N}} |f|\,d\mu<\infty
+> \quad\Longleftrightarrow\quad
+> \sum_{n=1}^{\infty}|f(n)|<\infty.
 > $$
 >
-> By [Exercise 7.12(1) (The Absolute-Integral Criterion)](Exercise%207.12%281%29%20%28The%20Absolute-Integral%20Criterion%29.md), $f$ is integrable if and only if this quantity is finite, which is exactly absolute convergence of $\sum_{n=1}^{\infty}f(n)$.
+> The last condition is exactly absolute convergence of $\sum_{n=1}^{\infty}f(n)$.
 >
 > Now suppose $f$ is integrable. By [Definition 43 (Integrable Function)](../Definition%2043%20%28Integrable%20Function%29.md), its positive and negative parts both have finite integrals. Applying the counting-measure formula to the two parts gives two finite series sums, so their difference is the limit of the differences of their partial sums. Using $f=f^+-f^-$ from [Definition 31 (Positive and Negative Parts)](../../Chapter%205%20-%20Measurable%20Functions/Definition%2031%20%28Positive%20and%20Negative%20Parts%29.md), we obtain
 >

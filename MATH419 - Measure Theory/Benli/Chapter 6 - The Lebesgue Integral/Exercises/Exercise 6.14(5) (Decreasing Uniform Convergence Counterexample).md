@@ -3,6 +3,10 @@
 >
 > If $f_n=\frac{1}{n}\cdot\chi_{[n,\infty)}$, show that the sequence $(f_n)$ is decreasing and converges uniformly to $f=0$. Also show that $\lim_{n\to\infty}\int f_n\,dm\ne\int f\,dm$. (So there is no decreasing version of the [monotone convergence theorem](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md), even for uniformly convergent sequences.)
 
+*Remark.* Kişi $N \geq x$ seçerek pointwise conv. olduğunu da gösterebilir. Aşağıdaki metot ile uni conv olduğunu gösterdik.
+
+*Remark.* $f_n$ burada simple, we fix $n$.
+
 ###### Proof.
 > [!pf] *Proof.* **Key idea.** The height $1/n$ controls the uniform error, while the set on which $f_n$ has that height has infinite measure.
 >

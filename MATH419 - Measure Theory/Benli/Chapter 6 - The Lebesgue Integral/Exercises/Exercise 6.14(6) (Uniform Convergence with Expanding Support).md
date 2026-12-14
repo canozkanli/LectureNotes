@@ -4,7 +4,9 @@
 > Let $f_n=\frac{1}{n}\cdot\chi_{[0,n]}$. Show that $f_n$ converges uniformly to $f=0$ but $\lim_{n\to\infty}\int f_n\,dm\ne\int f\,dm$. Why does this not contradict the [monotone convergence theorem](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md)?
 
 ###### Proof.
-> [!pf] *Proof.* For every $n\ge1$ and $x\in\mathbb{R}$, $0\le f_n(x)\le 1/n$, with equality in the upper bound at $x=0$. Hence
+> [!pf] *Proof.* **Key idea.** The height $1/n$ tends to zero, while the interval length $n$ grows at the rate that keeps the integral equal to $1$.
+>
+> For every $n\ge1$ and $x\in\mathbb{R}$, $0\le f_n(x)\le 1/n$, with equality in the upper bound at $x=n$. Hence
 >
 > $$
 > \sup_{x\in\mathbb{R}}|f_n(x)-0|=\frac{1}{n}\longrightarrow 0.
@@ -18,7 +20,7 @@
 >
 > Consequently, $\lim_{n\to\infty}\int_{\mathbb{R}} f_n\,dm=1$, while $\int_{\mathbb{R}}\lim_{n\to\infty}f_n\,dm=0$.
 >
-> The supports expand since $[0,n]\subseteq[0,n+1]$. At $x=n+1$, $f_n(n+1)=0<1/(n+1)=f_{n+1}(n+1)$. At $x=0$, however, $f_n(0)=1/n>1/(n+1)=f_{n+1}(0)$. Thus the sequence is neither increasing nor decreasing. The inequality at $x=0$ shows that the increasing-sequence hypothesis of [Theorem 27 (Monotone Convergence Theorem)](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md) fails.$\blacksquare$
+> At $x=1$, $f_1(1)=1>1/2=f_2(1)$, so the increasing-sequence hypothesis of [Theorem 27 (Monotone Convergence Theorem)](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md) fails. The values also increase at newly included points, since $f_n(n+1)=0<1/(n+1)=f_{n+1}(n+1)$.$\blacksquare$
 
 ###### Dependencies.
 - [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md)

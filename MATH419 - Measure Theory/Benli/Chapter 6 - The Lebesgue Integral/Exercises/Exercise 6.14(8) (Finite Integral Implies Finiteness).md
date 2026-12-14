@@ -2,9 +2,11 @@
 > [!ex] [Exercise 6.14(8) (Finite Integral Implies Finiteness)](Exercise%206.14%288%29%20%28Finite%20Integral%20Implies%20Finiteness%29.md): Let $f\in M^+(X,\mathcal{A})$ and suppose the integral $\int f\,d\mu<\infty$. Then show that the set $f^{-1}(\infty)=\{x\in X\mid f(x)=\infty\}$ is a null set.
 
 ###### Proof.
-> [!pf] *Proof.* Let $E=f^{-1}(\{+\infty\})$. By [Definition 32 (Measurable Extended Real-Valued Function)](../../Chapter%205%20-%20Measurable%20Functions/Definition%2032%20%28Measurable%20Extended%20Real-Valued%20Function%29.md), each set $\{x\in X:f(x)>k\}$ is measurable. Their intersection over $k\ge1$ is $E$, so $E$ is measurable.
+> [!pf] *Proof.* **Key idea.** On the set where $f=+\infty$, a simple function lying below $f$ can take an arbitrarily large finite value.
 >
-> For each integer $k\ge1$, define the nonnegative measurable simple function $\varphi_k=k\chi_E$. On $E$, $\varphi_k(x)=k\le+\infty=f(x)$. On $X\setminus E$, $\varphi_k(x)=0\le f(x)$. Hence $\varphi_k\le f$ everywhere. By [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Definition 41 (Integral of A Nonnegative Function)](../Definition%2041%20%28Integral%20of%20A%20Nonnegative%20Function%29.md),
+> Let $E=\{x\in X:f(x)=+\infty\}$. By [Definition 32 (Measurable Extended Real-Valued Function)](../../Chapter%205%20-%20Measurable%20Functions/Definition%2032%20%28Measurable%20Extended%20Real-Valued%20Function%29.md), $E=\bigcap_{k=1}^{\infty}\{f>k\}$ is measurable.
+>
+> For every integer $k\ge1$, the nonnegative simple function $\varphi_k=k\chi_E$ lies below $f$, since $f=+\infty$ on $E$ and $f\ge0$ elsewhere. By [Definition 40 (Integral of A Simple Function)](../Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md) and [Definition 41 (Integral of A Nonnegative Function)](../Definition%2041%20%28Integral%20of%20A%20Nonnegative%20Function%29.md),
 >
 > $$
 > k\mu(E)=\int\varphi_k\,d\mu\le\int f\,d\mu<\infty.

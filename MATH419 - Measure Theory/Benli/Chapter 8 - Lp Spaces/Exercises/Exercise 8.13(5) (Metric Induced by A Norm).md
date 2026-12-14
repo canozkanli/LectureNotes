@@ -7,6 +7,33 @@
 >
 > If $V$ is a normed linear space with norm $N$, then show that the function $d(u,v)=N(u-v)$ defines a metric on $V$.
 
+###### Proof.
+> [!pf] *Proof.* **Key idea.** Use the norm axioms on vector differences. For the triangle inequality, split $u-v=(u-w)+(w-v)$.
+>
+> Let $u,v,w\in V$. Since $N$ is a norm as in [Definition 44 (Norm and Seminorm)](../Definition%2044%20%28Norm%20and%20Seminorm%29.md), $d(u,v)=N(u-v)\ge 0$, and
+>
+> $$
+> d(u,v)=0\iff N(u-v)=0\iff u-v=0\iff u=v.
+> $$
+>
+> By absolute homogeneity,
+>
+> $$
+> d(u,v)=N\bigl(-(v-u)\bigr)=|-1|N(v-u)=N(v-u)=d(v,u).
+> $$
+>
+> By the triangle inequality for $N$ and the symmetry just proved,
+>
+> $$
+> \begin{aligned}
+> d(u,v)&=N\bigl((u-w)+(w-v)\bigr)\\
+> &\le N(u-w)+N(w-v)\\
+> &=d(u,w)+d(w,v)=d(u,w)+d(v,w).
+> \end{aligned}
+> $$
+>
+> Therefore $d$ is a metric on $V$.$\blacksquare$
+
 ###### Dependencies.
 - [Definition 44 (Norm and Seminorm)](../Definition%2044%20%28Norm%20and%20Seminorm%29.md)
 

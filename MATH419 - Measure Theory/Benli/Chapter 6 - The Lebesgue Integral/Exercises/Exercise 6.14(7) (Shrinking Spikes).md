@@ -8,7 +8,16 @@
 > - Does the [Fatou’s Lemma](../Lemma%2013%20%28Fatou%E2%80%99s%20Lemma%29.md) apply?
 
 ###### Proof.
-> [!pf] *Proof.* To test uniform convergence to zero, fix $\varepsilon=\frac12$. For each $n\ge1$, choose $x_n=\frac{3}{2n}\in[1/n,2/n]$. Then $|g_n(x_n)-g(x_n)|=n>\varepsilon$. For any proposed index $N\ge1$, the choice $n=N$ and $x=x_N$ violates the uniform convergence bound. Thus $g_n$ does not converge uniformly to $g$.
+> [!pf] *Proof.* **Key idea.** To disprove uniform convergence, choose a point inside the interval where $g_n$ has height $n$. This point can depend on $n$.
+>
+> The negation of uniform convergence is
+>
+> $$
+> \exists\varepsilon>0\ \forall N\in\mathbb{N}\ \exists n\ge N\ \exists x\in\mathbb{R}
+> \quad |g_n(x)-g(x)|\ge\varepsilon.
+> $$
+>
+> Fix $\varepsilon=\frac12$. For any $N\ge1$, take $n=N$ and $x=\frac{3}{2n}\in[1/n,2/n]$. Then $|g_n(x)-g(x)|=n\ge\varepsilon$, so $g_n$ does not converge uniformly to $g$.
 >
 > If $(g_n)$ were increasing, then $g_2(1)\le g_3(1)\le g_4(1)$. But $g_2(1)=2$ and $g_4(1)=0$. The increasing-sequence hypothesis of the [Monotone Convergence Theorem](../Theorem%2027%20%28Monotone%20Convergence%20Theorem%29.md) therefore fails.
 >

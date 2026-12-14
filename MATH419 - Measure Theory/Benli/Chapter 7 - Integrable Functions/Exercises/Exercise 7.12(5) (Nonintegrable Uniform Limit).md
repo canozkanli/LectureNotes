@@ -4,15 +4,9 @@
 > [!rem] Existing class-note hint: the harmonic series diverges. Existing class annotation: “exercise'ları çözecekmişsiz, ikinci mt'de çıkabilirmiş.” The class note places this prompt immediately before the dominated convergence theorem.
 
 ###### Proof.
-> [!pf] *Proof.* Let $X=\mathbb{N}=\{1,2,\ldots\}$, let $\mathcal{A}=\mathcal{P}(\mathbb{N})$, and let $\mu$ be counting measure. Define $f(k)=1/k$ and
+> [!pf] *Proof.* **Key idea.** The terms of the harmonic series tend to zero, so cutting off its tail gives a small uniform error. The series diverges, so the limit has infinite integral under counting measure.
 >
-> $$
-> f_n(k)=
-> \begin{cases}
-> 1/k,&1\le k\le n,\\
-> 0,&k>n.
-> \end{cases}
-> $$
+> Take $X=\mathbb{N}=\{1,2,\ldots\}$, $\mathcal{A}=\mathcal{P}(\mathbb{N})$, and let $\mu$ be counting measure. Define $f(k)=1/k$ and $f_n=f\chi_{\{1,\ldots,n\}}$.
 >
 > By [Exercise 6.14(3) (Integration with Counting Measure)](../../Chapter%206%20-%20The%20Lebesgue%20Integral/Exercises/Exercise%206.14%283%29%20%28Integration%20with%20Counting%20Measure%29.md), $\int_X |f_n|\,d\mu=\sum_{k=1}^n 1/k<\infty$ for each $n$. Thus every $f_n$ is integrable by [Exercise 7.12(1) (The Absolute-Integral Criterion)](Exercise%207.12%281%29%20%28The%20Absolute-Integral%20Criterion%29.md).
 >
