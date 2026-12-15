@@ -1,5 +1,5 @@
 
-> [!ex] [Exercise 69 (Duals of Three Plane Drawings)](Exercise%2069%20%28Duals%20of%20Three%20Plane%20Drawings%29.md): Find the duals of the following drawings.
+> [!ex] [Exercise 69No (Duals of Three Plane Drawings)](Exercise%2069No%20(Duals%20of%20Three%20Plane%20Drawings).md): Find the duals of the following drawings.
 >
 > ![The three plane drawings labeled (a), (b), and (c)](../../_attachments/bickle-ex-5-4-1.png)
 

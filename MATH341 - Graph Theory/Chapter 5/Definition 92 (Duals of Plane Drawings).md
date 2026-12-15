@@ -6,7 +6,7 @@
 ###### Examples.
 > [!eg] Ex. 1: For the illustrated triangular prism $K_{3}\square K_{2}$, the dual is $P_{3}+K_{2}$.
 
-> [!eg] Ex. 2: Suggested exercise. Final result {unresolved}. See [Exercise 69 (Duals of Three Plane Drawings)](Exercises/Exercise%2069%20%28Duals%20of%20Three%20Plane%20Drawings%29.md).
+> [!eg] Ex. 2: Suggested exercise. Final result {unresolved}. See [Exercise 69No (Duals of Three Plane Drawings)](Exercise%2069No%20(Duals%20of%20Three%20Plane%20Drawings).md).
 
 > [!eg] Ex. 3: Suggested exercise. Final result {unresolved}. See [Exercise 70 (Taking the Dual Twice)](Exercises/Exercise%2070%20%28Taking%20the%20Dual%20Twice%29.md).
 

@@ -1,5 +1,5 @@
 
-> [!ex] [Exercise 60 (Clique Number Through Blocks)](Exercise%2060%20%28Clique%20Number%20Through%20Blocks%29.md): State and prove a result analogous to [Proposition 4.14 4.14](../Proposition%2021%20%28Coloring%20Through%20Blocks%29.md) for $\omega$ over the blocks of a graph.
+> [!ex] [Exercise 60 (Clique Number Through Blocks)](Exercise%2060%20%28Clique%20Number%20Through%20Blocks%29.md): State and prove a result analogous to [Proposition 4.14](../Proposition%2021%20%28Coloring%20Through%20Blocks%29.md) for $\omega$ over the blocks of a graph.
 
 ###### Dependencies.
 - [Proposition 21 (Coloring Through Blocks)](../Proposition%2021%20%28Coloring%20Through%20Blocks%29.md)

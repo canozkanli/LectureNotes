@@ -1,5 +1,5 @@
 
-> [!ex] [Exercise 59 (Clique and Independence Under Operations)](Exercise%2059%20%28Clique%20and%20Independence%20Under%20Operations%29.md): State and prove results analogous to [Proposition 4.15 4.15](../Proposition%2022%20%28Coloring%20Joins%29.md) for $\omega$ and $\alpha$ for a disjoint union and the join.
+> [!ex] [Exercise 59 (Clique and Independence Under Operations)](Exercise%2059%20%28Clique%20and%20Independence%20Under%20Operations%29.md): State and prove results analogous to [Proposition 4.15](../Proposition%2022%20%28Coloring%20Joins%29.md) for $\omega$ and $\alpha$ for a disjoint union and the join.
 
 ###### Dependencies.
 - [Proposition 22 (Coloring Joins)](../Proposition%2022%20%28Coloring%20Joins%29.md)
