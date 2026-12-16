@@ -1,5 +1,5 @@
 
-> [!ex] [Exercise 64 (Wheel Exterior Regions)](Exercise%2064%20%28Wheel%20Exterior%20Regions%29.md): Find plane drawings of $W_{5}$ with the exterior region having length $3$ and length $5$.[^erratum]
+> [!ex] [Exercise 64 (Wheel Exterior Regions)](Exercise%2064%20%28Wheel%20Exterior%20Regions%29.md): Find plane drawings of $W_{5}$ with the exterior region having length $3$ and length $4$.[^erratum]
 
 
 ###### Dependencies.
